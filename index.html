@@ -24,6 +24,7 @@
     <nav class="nav-links" aria-label="Navegación principal">
       <a href="#filosofia">Filosofía</a>
       <a href="#areas">Áreas</a>
+      <a href="#bio-ai">BIO AI</a>
       <a href="#metodo">Método</a>
       <a href="#recursos">Recursos</a>
       <a class="nav-cta" href="#contacto">Conectar <span>↗</span></a>
@@ -77,9 +78,28 @@
       </div>
     </section>
 
+    <section class="bio-ai section-wrap" id="bio-ai">
+      <div class="section-heading"><div><div class="section-tag">03 — INTELIGENCIA BIOLÓGICA</div><h2>BIO AI <em>MONITOR</em></h2></div><p>Un panel experimental que transforma señales de wearables en una lectura visual de tendencias, con contexto y sin diagnósticos.</p></div>
+      <div class="monitor-shell">
+        <div class="monitor-topbar"><div class="monitor-brand"><span class="ai-symbol">✳</span><div><strong>BIOVAL / NEURAL OBSERVER</strong><small>BIOMETRIC SIGNAL ANALYSIS · BUILD 0.1</small></div></div><div class="monitor-live"><span class="live-dot"></span><span id="monitor-state">SIMULACIÓN ACTIVA</span><span class="monitor-clock" id="monitor-clock">--:--:--</span></div></div>
+        <div class="monitor-toolbar"><div><span class="device-icon">⌚</span><span><strong>WEARABLE NODE 01</strong><small id="device-status">Fuente de datos: simulador local</small></span></div><button class="monitor-button" id="device-toggle" type="button">Vincular dispositivo <span>↗</span></button></div>
+        <div class="metric-grid">
+          <article class="metric-card"><div class="metric-label">FRECUENCIA CARDÍACA <span>♥</span></div><div class="metric-value"><strong id="heart-rate">72</strong><small>bpm</small></div><div class="metric-foot"><span class="metric-indicator"></span> SEÑAL SIMULADA <span class="metric-change" id="heart-trend">estable</span></div><svg class="metric-chart" viewBox="0 0 220 44" preserveAspectRatio="none" aria-label="Tendencia simulada de frecuencia cardíaca"><polyline id="heart-line" points="0,26 20,22 40,25 60,12 80,20 100,18 120,25 140,13 160,18 180,12 200,20 220,15"/></svg></article>
+          <article class="metric-card"><div class="metric-label">SATURACIÓN SpO₂ <span>◉</span></div><div class="metric-value"><strong id="spo2">98</strong><small>%</small></div><div class="metric-foot"><span class="metric-indicator"></span> SEÑAL SIMULADA <span class="metric-change">estimación</span></div><svg class="metric-chart" viewBox="0 0 220 44" preserveAspectRatio="none" aria-label="Tendencia simulada de saturación"><polyline id="spo2-line" points="0,22 20,20 40,21 60,18 80,22 100,19 120,20 140,17 160,20 180,18 200,20 220,17"/></svg></article>
+          <article class="metric-card"><div class="metric-label">TEMPERATURA <span>⌁</span></div><div class="metric-value"><strong id="body-temp">36.6</strong><small>°C</small></div><div class="metric-foot"><span class="metric-indicator"></span> SEÑAL SIMULADA <span class="metric-change">tendencia</span></div><svg class="metric-chart" viewBox="0 0 220 44" preserveAspectRatio="none" aria-label="Tendencia simulada de temperatura"><polyline id="temp-line" points="0,24 20,23 40,22 60,23 80,20 100,21 120,19 140,21 160,20 180,18 200,19 220,17"/></svg></article>
+          <article class="metric-card"><div class="metric-label">VARIABILIDAD HRV <span>⌁</span></div><div class="metric-value"><strong id="hrv">54</strong><small>ms</small></div><div class="metric-foot"><span class="metric-indicator"></span> SEÑAL SIMULADA <span class="metric-change">contextual</span></div><svg class="metric-chart" viewBox="0 0 220 44" preserveAspectRatio="none" aria-label="Tendencia simulada de variabilidad cardíaca"><polyline id="hrv-line" points="0,24 20,18 40,25 60,15 80,21 100,13 120,24 140,18 160,22 180,12 200,20 220,16"/></svg></article>
+        </div>
+        <div class="monitor-lower">
+          <div class="signal-panel"><div class="panel-heading"><div><span class="section-tag">SIGNAL STREAM</span><h3>Actividad biométrica</h3></div><span class="stream-tag">● STREAM / DEMO</span></div><canvas id="bio-chart" height="150" aria-label="Gráfico de señales biométricas simuladas"></canvas><div class="chart-legend"><span><i class="legend-cyan"></i> Pulso</span><span><i class="legend-blue"></i> Variabilidad</span><span>Últimos 60 s</span></div></div>
+          <div class="ai-panel"><div class="panel-heading"><div><span class="section-tag">AI INTERPRETATION</span><h3>Neural Observer</h3></div><span class="ai-status">● ONLINE</span></div><div class="ai-readout"><span class="ai-pulse">✳</span><div><small>ANÁLISIS DE TENDENCIA</small><strong id="ai-summary">Señales simuladas estables.</strong></div></div><p id="ai-detail">El modelo de demostración observa cambios recientes y resume patrones. No realiza diagnósticos ni sustituye una valoración profesional.</p><div class="ai-confidence"><span>CALIDAD DE DEMO</span><strong>DATOS SINTÉTICOS</strong></div><button class="refresh-analysis" id="refresh-analysis" type="button">Actualizar análisis <span>↻</span></button></div>
+        </div>
+        <div class="monitor-disclaimer"><span>ⓘ</span> DEMOSTRACIÓN INTERACTIVA: todos los valores son ficticios y se generan localmente. La conexión con un wearable real todavía no está implementada. No uses este panel para tomar decisiones médicas.</div>
+      </div>
+    </section>
+
     <section class="method section-wrap" id="metodo">
       <div class="method-panel">
-        <div class="section-tag">03 — PROTOCOLO BIOVAL</div>
+        <div class="section-tag">04 — PROTOCOLO BIOVAL</div>
         <div class="method-layout"><div><h2>Menos promesas.<br><em>Más método.</em></h2><p class="method-intro">Una forma sencilla de explorar ideas sin confundir correlación con causalidad ni convertir cada dato en una conclusión.</p></div>
           <div class="steps">
             <div class="step"><span>01</span><div><h3>Pregunta</h3><p>Define qué quieres comprender y por qué importa.</p></div><b>↗</b></div>
@@ -92,7 +112,7 @@
     </section>
 
     <section class="resources section-wrap" id="recursos">
-      <div class="section-heading"><div><div class="section-tag">04 — CUADERNO DE CAMPO</div><h2>Empieza por lo <em>esencial</em></h2></div><p>Pequeñas guías para desarrollar criterio antes de probar cualquier tendencia.</p></div>
+      <div class="section-heading"><div><div class="section-tag">05 — CUADERNO DE CAMPO</div><h2>Empieza por lo <em>esencial</em></h2></div><p>Pequeñas guías para desarrollar criterio antes de probar cualquier tendencia.</p></div>
       <div class="resource-list">
         <a class="resource-row" href="#contacto"><span class="resource-num">R—01</span><span class="resource-title">Entender tus ritmos de descanso</span><span class="resource-type">GUÍA / SUEÑO</span><span class="resource-arrow">↗</span></a>
         <a class="resource-row" href="#contacto"><span class="resource-num">R—02</span><span class="resource-title">Leer métricas de un wearable con criterio</span><span class="resource-type">NOTAS / DATOS</span><span class="resource-arrow">↗</span></a>
@@ -101,7 +121,7 @@
     </section>
 
     <section class="contact section-wrap" id="contacto">
-      <div class="contact-box"><div><div class="section-tag">05 — CONECTA CON EL LAB</div><h2>La curiosidad<br>es el <em>punto de partida.</em></h2><p>¿Tienes una pregunta, una idea o una propuesta educativa? Hablemos de ciencia y tecnología con criterio.</p></div>
+      <div class="contact-box"><div><div class="section-tag">06 — CONECTA CON EL LAB</div><h2>La curiosidad<br>es el <em>punto de partida.</em></h2><p>¿Tienes una pregunta, una idea o una propuesta educativa? Hablemos de ciencia y tecnología con criterio.</p></div>
         <a class="button button-primary" href="mailto:hola@biovallab.example?subject=Contacto%20BIOVAL%20LAB">Escribir al laboratorio <span>↗</span></a>
         <div class="contact-decoration">BVL<span>✳</span></div>
       </div>
